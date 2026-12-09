@@ -16,7 +16,7 @@ But also, **always check your references.**
 ![](/birdanatomy/birdwing01.webp)
 
 # 02 - Primaries, Secondaries, and Tertials
-![](/birdanatomy/birdwing02.webp)
+![](/birdanatomy/birdwing02_v2.webp)
 
 References: [[1]](https://www.inaturalist.org/photos/165796939)
 
