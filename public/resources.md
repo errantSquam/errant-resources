@@ -258,13 +258,18 @@ However, the Visual Library section has a lot of specific resources :)
 
 - Various nude human pose packs from **Artstation**, which range between $10-30. Worth picking up one for high-res references!
 
-### Anime
+- [**Gesture Drawing Party**](https://www.youtube.com/@gesdrawparty) is a YouTube channel with free, recorded gesture drawing sessions.
+
+
+### Stylized
 
 - [**Settei Dreams**](https://setteidreams.net/settei/) for reference sheets/turnarounds of anime characters.
 
 - [**Sakugabooru**](https://www.sakugabooru.com/) for cool animation shots. You can pause or play the animations at slower speeds. Great for practicing action frames.
+  - You can also search Sakugabooru by the [character design](https://www.sakugabooru.com/post?tags=character_design) tag.
 
-- [**Gesture Drawing Party**](https://www.youtube.com/@gesdrawparty) is a YouTube channel with free, recorded gesture drawing sessions.
+- [**Character Design References**](https://characterdesignreferences.com/)
+
 
 ### Fashion
 - [**Fashion History**](https://fashionhistory.fitnyc.edu/)
