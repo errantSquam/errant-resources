@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import logoDark from "./logo-dark.svg";
 import logoLight from "./logo-light.svg";
 import Markdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import remarkToc from "remark-toc";
 import rehypeSlug from "rehype-slug";
 import rehypeExternalLinks from "rehype-external-links";
@@ -34,7 +35,7 @@ export function Welcome() {
   })
 
   useEffect(() => {
-    
+
     let tempTab = params.tab
     console.log(params)
     if (tempTab !== undefined) {
@@ -51,17 +52,18 @@ export function Welcome() {
   return (
     <main className="flex flex-col p-10 pt-16 pb-4 space-y-4 w-full md:w-2/3">
       <div id="top" />
-      <div><b> Looking for bird wing tutorials? Head over to <a href = "/birdanatomy/" className = "underline cursor-pointer">this link!</a></b></div>
+      <div><b> Looking for bird wing tutorials? Head over to <a href="/birdanatomy/" className="underline cursor-pointer">this link!</a></b></div>
 
       <Markdown
         remarkPlugins={[
           [remarkToc, { tight: true, maxDepth: 3 }],
+          [remarkGfm]
 
         ]}
 
         rehypePlugins={[
           [rehypeSlug],
-          [rehypeExternalLinks, {target: '_blank'}]
+          [rehypeExternalLinks, { target: '_blank' }]
         ]}
       >{mdQuery.isSuccess ? mdQuery.data : "Loading..."}</Markdown>
 
