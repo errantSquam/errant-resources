@@ -90,11 +90,12 @@ These are also worth a watch, and free! I tend to prefer no-nonsense YouTube vid
 - Any of [James Gurney's landscape painting processes. ](https://www.youtube.com/@JamesGurney) 
   - He explains his process as he paints, which is really helpful.
   - Mostly for traditional medium.
-- [Aaron Blaise's Simple Methods for painting Light and Shadow](https://www.youtube.com/watch?v=vZ5ulFxA-eA).
-  - Very good beginner introduction to rendering.
 - Any of [hungryclicker's speedpaints](https://www.youtube.com/@hungryclicker)
   - Hungry Clicker mostly draws anime humans, but their range is pretty good. Quite a bit of realism in there too, and a variety of human face and body types. Good to analyze, though maybe overwhelming for beginners.
-
+- ~~[Aaron Blaise's Simple Methods for painting Light and Shadow](https://www.youtube.com/watch?v=vZ5ulFxA-eA).~~
+  - **DISCLAIMER:** I am leaving this up because it's free content and offers negligible contribution to the individual.
+  - However, there are accusations levied at Aaron Blaise and I no longer support his **paid courses**.
+  - If you'd like to do further reading: [[receipts 1]](https://x.com/MAMETCHl/status/1269059437140103169?lang=en) [[receipts 2]](https://bsky.app/profile/kikidoodle.bsky.social/post/3n4xplpl3kc27) 
 ---
 ## Other Mediums
 ### Pixel Art
@@ -145,10 +146,7 @@ If you're looking for a graphic design/prototyping program, I'll always recommen
 ---
 ## Anatomy 
 
-- (PAID) [**Aaron Blaise's animal courses**](https://creatureartteacher.com/product-category/tutorials-lessons/animal-drawing-lessons/) 
-  - These courses frequently go on sale for as low as $5-10. You can sign up for his newsletter to keep up to date on these deals!
-  - A lot of them come with PSDs you can play around with, too. Highly recommend.
-  - Recommendation: **Beginner, Intermediate, Advanced**
+
 
 ### Human Anatomy
 
@@ -205,9 +203,6 @@ If you're looking for a graphic design/prototyping program, I'll always recommen
   - Links are to eBooks, but they're also available as physical copies (while stocks last).
   - Recommendation: **Beginner, Intermediate**
 
-- (PAID) [**How to draw Birds of Prey** with **Aaron Blaise**](https://creatureartteacher.com/product/how-to-draw-birds-of-prey-with-aaron-blaise/)
-  - Yes, I'm recommending Aaron Blaise a second time because he's just that good.
-  - Recommendation: **Beginner, Intermediate, Advanced**
 
 
 
@@ -233,7 +228,7 @@ If you're looking for a graphic design/prototyping program, I'll always recommen
 
 ### General Animal Anatomy
 
-No tutorials that I've thoroughly vetted at the moment, besides Aaron Blaise's courses! You can't go wrong with those.
+No tutorials that I've thoroughly vetted at the moment!
 
 However, the Visual Library section has a lot of specific resources :)
 
