@@ -96,6 +96,7 @@ These are also worth a watch, and free! I tend to prefer no-nonsense YouTube vid
   - **DISCLAIMER:** I am leaving this up because it's free content and offers negligible contribution to the individual.
   - However, there are accusations levied at Aaron Blaise and I no longer support his **paid courses**.
   - If you'd like to do further reading: [[receipts 1]](https://x.com/MAMETCHl/status/1269059437140103169?lang=en) [[receipts 2]](https://bsky.app/profile/kikidoodle.bsky.social/post/3n4xplpl3kc27) 
+  - *TODO: Replace with Internet Archive links. As of writing this, it is currently down...*
 ---
 ## Other Mediums
 ### Pixel Art
@@ -129,7 +130,7 @@ For me, I learned best taking apart models from video games and inspecting how t
   - He also uses some uncommon modelling techniques, such as using proportional editing instead of sculpt -> retopo!
   - Recommendation: **Beginner, Intermediate, Advanced**
 
-- (FREE) [**A better method for Toon Shaders** by **TheSicklyWizard**](https://youtu.be/7Pi5AUwyIJU?si=qeqOGryLuEMO0L21)
+- (FREE) [**A better method for Toon Shaders** by **TheSicklyWizard**](https://youtu.be/7Pi5AUwyIJU)
   - Quick video explaining a non-color ramp shader that's equally as simple and more reactive to colored lights.
 
 ### Vector Art/Graphic Design
